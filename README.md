@@ -3,10 +3,10 @@
 💻 Data Science Engineer | 🦷🩻 Research Specialist| 🎓 MSc Student at IMC Krems
 
 ## Studies
-- 🇦🇹 **Engineering Responsible AI Systems** (MSc.), IMC Krems: *in progress* 
-- 🇨🇿 **BSc Computer Software Engineering** with *Summa Cum Laude*
-- 🇦🇹 Exchange semester in **Biomedical Engineering** at FH Technikum Wien
-- 🇸🇰 MSc in **Marketing Strategies**, Slovakia 
+- 🇦🇹 **Engineering Responsible AI Systems** (MSc.), IMC Krems: *in progress* , Austria
+- 🇦🇹 Exchange semester in **Biomedical Engineering** at FH Technikum Wien, Austria
+- 🇨🇿 **BSc Computer Software Engineering** with *Summa Cum Laude*, Czech Republic
+- 🇸🇰 **MSc Marketing Strategies**, Slovakia 
 
 ## 🔬 What I care about
 - ⚖️ **Bias in medical AI**: building models that detect bias, and making models robust so they don't introduce bias into patient care
