@@ -2,12 +2,6 @@
 
 💻 Data Science Engineer | 🦷🩻 Research Specialist| 🎓 MSc Student at IMC Krems
 
-## Studies
-- 🇦🇹 **Engineering Responsible AI Systems** (MSc.), IMC Krems: *in progress* , Austria
-- 🇦🇹 Exchange semester in **Biomedical Engineering** at FH Technikum Wien, Austria
-- 🇨🇿 **BSc Computer Software Engineering** with *Summa Cum Laude*, Czech Republic
-- 🇸🇰 **MSc Marketing Strategies**, Slovakia 
-
 ## 🔬 What I care about
 - ⚖️ **Bias in medical AI**: building models that detect bias, and making models robust so they don't introduce bias into patient care
 - 🩺 **Clinical studies for SaMD**: building reliable ground truth through expert consensus in annotations, measuring inter-rater agreement (e.g. Cohen's / Fleiss' kappa), because bias between doctors affects both diagnosis and treatment
